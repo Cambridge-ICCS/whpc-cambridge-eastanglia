@@ -21,14 +21,13 @@ We are currently organising **two** exciting events for 2027:
 
 ## Past Events
 ### Friday, December 4 2026 - CIUK WHPC Breakfast
-WHPC Cambridge and East Anglia were represented at the Annual UK WHPC Chapters and Affiliates Breakfast at [CIUK 2026](https://womeninhpc.org/events/ciuk-2026-whpc-breakfast) by committee members Marion Weinzierl, Jack Franklin and Gwen Dawes. Marion did a fantastic job introducing our chapter amidst a number of exciting lightning talks. 
+WHPC Cambridge and East Anglia were represented at the Annual UK WHPC Chapters and Affiliates Breakfast at [CIUK 2026](https://womeninhpc.org/events/ciuk-2026-whpc-breakfast) by committee members Marion Weinzierl, Jack Franklin and Joe Wallwork. Marion did a fantastic job introducing our chapter amidst a number of exciting lightning talks. 
+The event was well attended and we're very grateful to Marion for her contributions and representation of our chapter. 
 
 <img src="images/IMG-20261204-WA0001.jpg" width="400">
 <img src="images/whpc-stickers-and-banner.jpg" width="400">
 
-We were also very pleased to unveil our new chapter banner and stickers, designed by Claudette Lopez, at CIUK. Watch out for our next event to score a holographic WHPC Cambridge and East Anglia sticker for your laptop!
-
-Congratulations to Marion, Jack and Gwen for organizing an excellent event! 
+We were also very pleased to unveil our new chapter banner and stickers, designed by Claudette Lopez. Watch out for our next event to score an eye-catching holographic WHPC Cambridge and East Anglia sticker for your laptop!
 
 
 ### Thursday, June 18 1pm - Durham HPC Days
