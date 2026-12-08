@@ -10,10 +10,25 @@ Welcome to Cambridge & East Anglia's WHPC Chapter!
 
 ## Upcoming Events
 
-WHPC Cambridge & East Anglia will be at the Annual UK WHPC Chapters and Affiliates Breakfast at [CIUK 2026](https://www.sc.stfc.ac.uk/ciuk-2026/)!
+We are currently organising **two** exciting events for 2027:
+
+ - Our community building event in March 2027 hosted in West Hub campus of University of Cambridge. 
+
+ - Our annual meetup in collaboration with RSEEE in May 2027 hosted by Anglia Ruskin University. 
+
+ More details coming soon! Please sign up to our LinkedIn group or mailing list to receive updates. 
 
 
 ## Past Events
+### Friday, December 4 2026 - CIUK WHPC Breakfast
+WHPC Cambridge and East Anglia were represented at the Annual UK WHPC Chapters and Affiliates Breakfast at [CIUK 2026](https://womeninhpc.org/events/ciuk-2026-whpc-breakfast) by committee members Marion Weinzierl, Jack Franklin and Joe Wallwork. Marion did a fantastic job introducing our chapter amidst a number of exciting lightning talks. 
+The event was well attended and we're very grateful to Marion for her contributions and representation of our chapter. 
+
+<img src="images/IMG-20261204-WA0001.jpg" width="400">
+<img src="images/whpc-stickers-and-banner.jpg" width="400">
+
+We were also very pleased to unveil our new chapter banner and stickers, designed by Claudette Lopez. Watch out for our next event to score an eye-catching holographic WHPC Cambridge and East Anglia sticker for your laptop!
+
 
 ### Thursday, June 18 1pm - Durham HPC Days
 WHPC Cambridge and East Anglia chapter has participated in the [Durham HPC Days](https://hpc-days.github.io/Durham-HPC-Days-2026)! Look out for committee members Tom Meltzer, Marion Weinzierl and Jack Franklin at the session ["We know what to do, so why aren't we doing it? Closing the EDI Implementation Gap with lessons from EuroHPC, UKRI and Beyond"](https://hpc-days.github.io/Durham-HPC-Days-2026/programme-days-2026/we-know-what-we-have-to-do-thursday-session-13-00/) on Thursday 1pm. 
